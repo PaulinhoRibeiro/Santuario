@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santuário · Estudo Profundo (Adventista + Ellen White)</title>
+    <!-- Fontes e ícones suaves -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Merriweather:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5efe6;
+            font-family: 'Inter', sans-serif;
+            color: #2e2a28;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background-color: rgba(255, 250, 240, 0.7);
+            backdrop-filter: blur(2px);
+            border-radius: 2.5rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            padding: 2.5rem 2rem;
+            border: 1px solid #e4d5c3;
+        }
+
+        /* cabeçalho com temática do santuário */
+        .header-symbol {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid #b59d7a;
+            padding-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .menorah-icon {
+            font-size: 2.8rem;
+            color: #c28f3b;
+            filter: drop-shadow(0 4px 6px #d4b48c);
+        }
+
+        .title-section h1 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            color: #4a3729;
+        }
+
+        .title-section h1 span {
+            font-weight: 600;
+            color: #8b5e3c;
+            font-style: italic;
+        }
+
+        .title-section p {
+            font-size: 1rem;
+            color: #6b4f3a;
+            background: #e8dccc;
+            display: inline-block;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            margin-top: 0.3rem;
+        }
+
+        /* grade principal */
+        .study-panels {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 2rem;
+            margin: 2.5rem 0 2rem;
+        }
+
+        @media (max-width: 900px) {
+            .study-panels {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* cartões de estudo */
+        .card {
+            background: #fffcf7;
+            border-radius: 2rem;
+            padding: 1.8rem 1.8rem 2rem;
+            box-shadow: 0 10px 25px -10px rgba(88, 57, 39, 0.2);
+            border: 1px solid #eedbcb;
+            transition: all 0.2s;
+        }
+
+        .card:hover {
+            border-color: #c3a78b;
+            box-shadow: 0 20px 30px -12px #aa8c70;
+        }
+
+        .card h2 {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-family: 'Merriweather', serif;
+            font-size: 1.9rem;
+            font-weight: 400;
+            color: #3e2f23;
+            border-left: 6px solid #b48647;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card h2 i {
+            font-size: 1.8rem;
+            color: #b48647;
+        }
+
+        .bible-verse {
+            background: #f2ebe1;
+            border-radius: 1.5rem;
+            padding: 1.4rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            border-left: 5px solid #a47e5c;
+            font-family: 'Merriweather', serif;
+            color: #3d332b;
+            box-shadow: inset 0 0 10px #faf0e4;
+        }
+
+        .egw-highlight {
+            background-color: #efe2d1;
+            border-radius: 1rem;
+            padding: 1.2rem 1.5rem;
+            margin: 1.8rem 0;
+            border-bottom: 3px solid #ab8b64;
+            font-size: 1.05rem;
+        }
+
+        .egw-highlight i {
+            color: #886a48;
+            margin-right: 0.8rem;
+            font-size: 1.6rem;
+            vertical-align: middle;
+        }
+
+        .button-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin: 1.8rem 0 1rem;
+        }
+
+        .btn-tab {
+            background: transparent;
+            border: 1px solid #cbb295;
+            border-radius: 40px;
+            padding: 0.6rem 1.4rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #5d4635;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-tab i {
+            font-size: 1rem;
+        }
+
+        .btn-tab.active {
+            background: #9f7e5c;
+            border-color: #7a5d41;
+            color: white;
+        }
+
+        .btn-tab:hover {
+            background: #dac5b1;
+            border-color: #9f7e5c;
+        }
+
+        .dynamic-content {
+            background: #fffbf5;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            min-height: 220px;
+            border: 1px dashed #dac0a7;
+            margin-top: 1rem;
+        }
+
+        .dynamic-content h3 {
+            color: #7d5f45;
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .dynamic-content p {
+            margin-bottom: 1rem;
+        }
+
+        .dynamic-content ul {
+            padding-left: 1.8rem;
+            margin: 1rem 0;
+        }
+
+        .timeline-symbol {
+            display: flex;
+            justify-content: space-between;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .timeline-item {
+            text-align: center;
+            flex: 1;
+            min-width: 100px;
+            border-top: 4px solid #c6a27a;
+            padding-top: 0.8rem;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: "✡";
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #f5efe6;
+            padding: 0 0.5rem;
+            color: #8f6d4b;
+            font-size: 1.2rem;
+        }
+
+        .item-title {
+            font-weight: 700;
+            color: #4f3e2e;
+        }
+
+        .item-desc {
+            font-size: 0.9rem;
+            color: #6f5541;
+        }
+
+        .section-divider {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin: 2rem 0 1.5rem;
+            color: #9e846b;
+        }
+
+        .section-divider hr {
+            flex: 1;
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #b1987c, transparent);
+        }
+
+        /* ===== ESTILOS PARA A SEÇÃO COMPLEMENTAR ===== */
+        .advanced-modules {
+            background: #fffcf7;
+            border-radius: 2rem;
+            padding: 2rem;
+            margin-top: 2rem;
+            border: 2px solid #b48647;
+        }
+
+        .advanced-modules h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2rem;
+            color: #3e2f23;
+            border-left: 6px solid #b48647;
+            padding-left: 1rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .module-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-bottom: 2rem;
+            background: #efe6db;
+            padding: 1.2rem;
+            border-radius: 3rem;
+            justify-content: center;
+        }
+
+        .module-btn {
+            background: transparent;
+            border: 2px solid #9b7b5b;
+            border-radius: 40px;
+            padding: 0.6rem 1.2rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #4a3729;
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .module-btn.active {
+            background: #b48647;
+            border-color: #7a5d41;
+            color: white;
+        }
+
+        .module-content {
+            display: none;
+            animation: fadeIn 0.3s;
+        }
+
+        .module-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .feature-card {
+            background: #faf3e9;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 6px solid #b48647;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .cosmology-section {
+            background: #2b1f15;
+            color: #f0e2d2;
+            padding: 1.5rem;
+            border-radius: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .timeline-event {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+            background: #efe6db;
+            padding: 1rem;
+            border-radius: 1rem;
+        }
+
+        .event-year {
+            background: #b48647;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-weight: 700;
+            min-width: 100px;
+            text-align: center;
+        }
+
+        .archaeology-item {
+            background: #4a3f35;
+            color: #f0e2d2;
+            padding: 1.2rem;
+            border-radius: 1rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .controversy-box {
+            background: #fff3e0;
+            border: 3px solid #ff9800;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fffcf7;
+            border-radius: 1rem;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: #b48647;
+            color: white;
+            padding: 0.8rem;
+        }
+
+        .comparison-table td {
+            padding: 0.8rem;
+            border-bottom: 1px solid #dacbbd;
+        }
+
+        .camp-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        .camp-north {
+            grid-column: 2;
+            background: #d4b48c;
+            padding: 0.8rem;
+            border-radius: 1rem;
+            font-weight: bold;
+        }
+
+        .camp-west {
+            grid-column: 1;
+            background: #c3a78b;
+            padding: 0.8rem;
+            border-radius: 1rem;
+        }
+
+        .camp-east {
+            grid-column: 3;
+            background: #b5926a;
+            padding: 0.8rem;
+            border-radius: 1rem;
+        }
+
+        .camp-south {
+            grid-column: 2;
+            background: #a57c55;
+            color: white;
+            padding: 0.8rem;
+            border-radius: 1rem;
+        }
+
+        .camp-center {
+            grid-column: 2;
+            background: #b48647;
+            color: white;
+            padding: 1rem;
+            border-radius: 1rem;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+
+        .cover-layer {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .cover-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: #e4d7c8;
+            padding: 0.8rem 1.2rem;
+            border-radius: 3rem;
+        }
+
+        .cover-color {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+
+        footer {
+            margin-top: 3rem;
+            text-align: center;
+            color: #846b54;
+            font-size: 0.95rem;
+            border-top: 1px solid #dacbbd;
+            padding-top: 2rem;
+        }
+
+        .footnote {
+            background: #e4d5c3;
+            border-radius: 30px;
+            padding: 0.2rem 1.5rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- cabeçalho simbólico (ORIGINAL) -->
+    <div class="header-symbol">
+        <div class="menorah-icon"><i class="fas fa-menorah"></i></div>
+        <div class="title-section">
+            <h1>ESTUDO DO <span>SANTUÁRIO</span></h1>
+            <p> perspectiva bíblica · adventista · Ellen G. White</p>
+        </div>
+    </div>
+
+    <!-- visão geral em linha do tempo / tipos (ORIGINAL) -->
+    <div class="timeline-symbol">
+        <div class="timeline-item"><span class="item-title">🌅 Pátio</span><br><span class="item-desc">Justificação</span></div>
+        <div class="timeline-item"><span class="item-title">🕯 Lugar Santo</span><br><span class="item-desc">Santificação</span></div>
+        <div class="timeline-item"><span class="item-title">👑 Santo dos Santos</span><br><span class="item-desc">Juízo / Expiação</span></div>
+        <div class="timeline-item"><span class="item-title">🕊 Ministério Celeste</span><br><span class="item-desc">Hebreus</span></div>
+    </div>
+
+    <!-- painéis principais de estudo interativo (ORIGINAL) -->
+    <div class="study-panels">
+        <!-- COLUNA 1 - Estrutura e Tipologia -->
+        <div class="card">
+            <h2><i class="fas fa-tabernacle"></i> Tabernáculo terrestre</h2>
+            <p><strong>Êxodo 25:8,9</strong> — “Me farão um santuário, para que eu possa habitar no meio deles; conforme tudo o que eu te mostrar para modelo do tabernáculo...”</p>
+            <div class="bible-verse">
+                <i class="fas fa-quote-left" style="color:#997b5c; opacity:0.7;"></i> “O santuário terrestre foi construído por Moisés segundo o modelo divino apresentado no monte. Ele era uma figura, isto é, uma representação em miniatura do santuário celestial.” <br>— <strong>Patriarcas e Profetas, p. 343</strong>
+            </div>
+
+            <!-- abas interativas (pátio, santo, santíssimo) -->
+            <div class="button-group" id="tabGroup">
+                <button class="btn-tab active" data-part="patio"><i class="fas fa-tent"></i> Pátio</button>
+                <button class="btn-tab" data-part="lugarSanto"><i class="fas fa-bread-slice"></i> Lugar Santo</button>
+                <button class="btn-tab" data-part="sanctum"><i class="fas fa-crown"></i> Santo dos Santos</button>
+            </div>
+
+            <div id="dynamicTerrestrial" class="dynamic-content">
+                <h3>🏛 Pátio (Êx 27:9-19)</h3>
+                <p>Altar de holocausto (cobre) e pia de bronze. Simbolizava a entrega do pecador e a purificação inicial. EGW: “O penitente dirigia-se ao altar, punha a mão sobre a vítima, confessava os pecados, transferindo-os assim para a oferta.” (<em>O Grande Conflito</em>, 417)</p>
+                <ul>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> <strong>Justificação pela fé</strong> — o cordeiro aponta para Jesus.</li>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> A pia: lavagem da contaminação diária.</li>
+                </ul>
+            </div>
+
+            <!-- referência extra EGW -->
+            <div class="egw-highlight">
+                <i class="fas fa-feather-alt"></i> “O santuário terrestre foi construído por Moisés segundo o modelo divino apresentado no monte. Ele era uma figura, isto é, uma representação em miniatura do santuário celestial.” — <strong>PP 343</strong>
+            </div>
+        </div>
+
+        <!-- COLUNA 2 - Ministério Celeste + Juízo Investigativo -->
+        <div class="card">
+            <h2><i class="fas fa-cloud-sun"></i> Santuário Celestial</h2>
+            <p><strong>Hebreus 8:1,2</strong> — “...temos um sumo sacerdote, o qual está assentado à destra do trono da majestade nos céus, ministro do santuário e do verdadeiro tabernáculo, que o Senhor fundou, e não o homem.”</p>
+            <div class="bible-verse">
+                <i class="fas fa-quote-right" style="color:#997b5c; opacity:0.7;"></i> “A purificação do santuário celestial envolve uma obra de investigação — um juízo. Isto era representado na purificação anual do santuário terrestre.” <br>— <strong>O Grande Conflito, p. 480</strong>
+            </div>
+
+            <!-- duas fases do ministério de Cristo -->
+            <div class="button-group" id="tabGroup2">
+                <button class="btn-tab active" data-heaven="daily"><i class="fas fa-sun"></i> Diário (santo)</button>
+                <button class="btn-tab" data-heaven="yearly"><i class="fas fa-star-of-david"></i> Anual (Yom Kipur)</button>
+            </div>
+
+            <div id="dynamicCelestial" class="dynamic-content">
+                <h3>📖 Ministério diário (desde a ascensão)</h3>
+                <p>Cristo, nosso Sumo Sacerdote, ministra Seu sangue em favor do pecador arrependido (Hebreus 7:25). EGW: “A intercessão de Cristo no santuário celestial é essencial para o plano da redenção.” (<em>Primeiros Escritos</em>, 260).</p>
+                <ul>
+                    <li><i class="fas fa-star-of-life" style="color:#9f7e5c;"></i> Perdão, poder e representação.</li>
+                    <li><i class="fas fa-star-of-life" style="color:#9f7e5c;"></i> As sete lâmpadas (Ap 4:5) simbolizam o ministério contínuo.</li>
+                </ul>
+            </div>
+
+            <!-- EGW sobre purificação -->
+            <div class="egw-highlight">
+                <i class="fas fa-feather-alt"></i> “Como o santuário terrestre era purificado pelo sangue das ofertas, assim o celestial há de ser purificado pelo sangue de Cristo.” — <strong>GC 417</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- secção teológica aprofundada (profecia e juízo) (ORIGINAL) -->
+    <div class="section-divider">
+        <i class="fas fa-scroll" style="font-size: 1.5rem; color:#886a48;"></i>
+        <hr>
+        <span style="font-weight: 500;">DANIEL 8:14 · JUÍZO INVESTIGATIVO</span>
+        <hr>
+        <i class="fas fa-hourglass-half" style="font-size: 1.5rem; color:#886a48;"></i>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; margin-top: 0.5rem;">
+        <!-- bloco da profecia -->
+        <div style="background: #ede3d6; border-radius: 1.5rem; padding: 1.5rem;">
+            <h3 style="color: #6e4f37; font-size: 1.7rem; font-weight: 400; display: flex; gap: 0.5rem;"><i class="fas fa-calendar-alt"></i> 2300 tardes e manhãs</h3>
+            <p>“Até duas mil e trezentas tardes e manhãs; e o santuário será purificado.” (Daniel 8:14). A visão estendia-se até à purificação do santuário celestial — início do juízo investigativo em 1844 (fim da profecia).</p>
+            <p style="background: #f2e3d2; border-radius: 30px; padding: 1rem;"><i class="fas fa-book-open"></i> EGW: “Compreendi que o santuário celestial é o centro da obra de Cristo em favor do homem. ... O entendimento correto deste assunto é fundamental para nossa fé.” — <strong>EGW, Mensagens Escolhidas I, 230</strong></p>
+        </div>
+        <!-- expiação e antítipo -->
+        <div style="background: #e9dbcc; border-radius: 1.5rem; padding: 1.5rem;">
+            <h3 style="color: #6e4f37; font-size: 1.7rem; font-weight: 400; display: flex; gap: 0.5rem;"><i class="fas fa-dove"></i> Expiação final</h3>
+            <p>No dia da expiação (Levítico 16) o sumo sacerdote purificava o santuário. Cristo, como nosso Sumo Sacerdote, iniciou em 1844 a purificação do celestial — juízo pré-advento. Isso define a mensagem do primeiro anjo (Ap 14:6,7).</p>
+            <p><i class="fas fa-check-circle" style="color:#8f6d4b;"></i> “O santuário em que Jesus ministra por nós é o grande original, do qual o construído por Moisés era uma cópia.” — <strong>GC 415</strong></p>
+        </div>
+    </div>
+
+    <!-- painel adicional sobre tipologia / paramentos / verdades (ORIGINAL) -->
+    <div style="margin: 2.5rem 0 1rem; background: #fcf4ea; border-radius: 2rem; padding: 2rem; border: 1px solid #dfcbb7;">
+        <h2 style="display: flex; gap: 0.5rem; color: #4b3829; font-size: 2rem;"><i class="fas fa-vest"></i> Mobiliário e vestes: lições do santuário</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 1.8rem; margin-top: 1.5rem;">
+            <div style="flex: 1; min-width: 200px;">
+                <ul style="list-style: none;">
+                    <li><i class="fas fa-fire" style="color:#c9582b;"></i> <strong>Altar de bronze</strong> — substituição, sacrifício de Cristo.</li>
+                    <li><i class="fas fa-water" style="color:#2b6c94;"></i> <strong>Pia</strong> — lavagem pela Palavra (Ef 5:26).</li>
+                    <li><i class="fas fa-bread-slice" style="color:#dba459;"></i> <strong>Mesa dos pães</strong> — Cristo, o Pão da vida; provisão contínua.</li>
+                    <li><i class="fas fa-candle-holder" style="color:#d4a017;"></i> <strong>Candelabro</strong> — Espírito Santo (Zc 4); luz do mundo.</li>
+                </ul>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+                <ul style="list-style: none;">
+                    <li><i class="fas fa-ankh" style="color:#c29368;"></i> <strong>Altar de incenso</strong> — orações dos santos (Ap 8:3); intercessão.</li>
+                    <li><i class="fas fa-archive" style="color:#5f4a33;"></i> <strong>Arca da Aliança</strong> — Lei de Deus; misericórdia e justiça.</li>
+                    <li><i class="fas fa-cloud" style="color:#8a7f75;"></i> <strong>Shekinah</strong> — presença divina, aprovação.</li>
+                </ul>
+            </div>
+            <div style="flex-basis: 100%; margin-top: 1rem; background: #e3d1bf; border-radius: 30px; padding: 0.7rem 1.8rem;">
+                <i class="fas fa-feather-alt"></i> “As verdades preciosas relativas ao ministério de Cristo no santuário celestial foram reveladas a João: ‘Vi o templo de Deus que se abriu no céu, e a arca da Sua aliança’ (Ap 11:19).” — EGW, Review and Herald, 1880.
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SEÇÃO COMPLEMENTAR: RECURSOS AVANÇADOS ===== -->
+    <div class="advanced-modules">
+        <h2><i class="fas fa-star"></i> Recursos Avançados para Estudo <i class="fas fa-star"></i></h2>
+        <p style="margin-bottom: 1.5rem; text-align: center;">15 módulos complementares para aprofundamento máximo</p>
+        
+        <!-- Navegação dos módulos (agora com 15 botões) -->
+        <div class="module-nav">
+            <button class="module-btn active" data-module="mod1"><i class="fas fa-key"></i> 1. Hermenêutica</button>
+            <button class="module-btn" data-module="mod2"><i class="fas fa-ruler-combined"></i> 2. Medidas</button>
+            <button class="module-btn" data-module="mod3"><i class="fas fa-dove"></i> 3. Ofertas</button>
+            <button class="module-btn" data-module="mod4"><i class="fas fa-calendar-alt"></i> 4. Festas</button>
+            <button class="module-btn" data-module="mod5"><i class="fas fa-palette"></i> 5. Cores</button>
+            <button class="module-btn" data-module="mod6"><i class="fas fa-gem"></i> 6. Urim/Tumim</button>
+            <button class="module-btn" data-module="mod7"><i class="fas fa-users"></i> 7. Sacerdócio</button>
+            <button class="module-btn" data-module="mod8"><i class="fas fa-music"></i> 8. Música</button>
+            <button class="module-btn" data-module="mod9"><i class="fas fa-hashtag"></i> 9. Números</button>
+            <button class="module-btn" data-module="mod10"><i class="fas fa-archway"></i> 10. Arqueologia</button>
+            <button class="module-btn" data-module="mod11"><i class="fas fa-history"></i> 11. Pioneiros</button>
+            <button class="module-btn" data-module="mod12"><i class="fas fa-bible"></i> 12. NT</button>
+            <button class="module-btn" data-module="mod13"><i class="fas fa-exclamation-triangle"></i> 13. Controvérsias</button>
+            <button class="module-btn" data-module="mod14"><i class="fas fa-universe"></i> 14. Fundamentos</button>
+            <button class="module-btn" data-module="mod15"><i class="fas fa-draw-polygon"></i> 15. Arquitetura</button>
+        </div>
+
+        <!-- Módulo 1: Hermenêutica (existente) -->
+        <div id="mod1" class="module-content active">
+            <div class="feature-card">
+                <h3><i class="fas fa-key"></i> O Santuário como Chave Hermenêutica</h3>
+                <p><strong>Não é uma doutrina entre outras — é o útero intelectual que fornece as ferramentas conceituais para entender Cristo e a salvação.</strong></p>
+                <ul style="margin-top: 1rem;">
+                    <li><i class="fas fa-check-circle" style="color:#b48647;"></i> Ilumina o <strong>sábado</strong> (a lei no Lugar Santíssimo)</li>
+                    <li><i class="fas fa-check-circle" style="color:#b48647;"></i> Explica o <strong>juízo</strong> no contexto do grande conflito</li>
+                    <li><i class="fas fa-check-circle" style="color:#b48647;"></i> Dá sentido à <strong>expiação</strong> (não penalidade, mas vindicação)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 2: Medidas (existente) -->
+        <div id="mod2" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-ruler-combined"></i> Medidas do Santuário</h3>
+                <div class="feature-grid">
+                    <div><strong>Pátio:</strong> 100 x 50 côvados (5:1)</div>
+                    <div><strong>Lugar Santo:</strong> 20 x 10 côvados (2:1)</div>
+                    <div><strong>Santíssimo:</strong> 10 x 10 côvados (perfeição)</div>
+                    <div><strong>Altar:</strong> 5 x 5 côvados (graça)</div>
+                    <div><strong>Arca:</strong> 2,5 x 1,5 côvados (transcendência)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 3: Ofertas (existente) -->
+        <div id="mod3" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-dove"></i> As Cinco Ofertas</h3>
+                <div class="feature-grid">
+                    <div><strong>🔥 Holocausto:</strong> Consagração total (Lv 1)</div>
+                    <div><strong>🌾 Manuel:</strong> Gratidão (Lv 2)</div>
+                    <div><strong>🕊 Pacífica:</strong> Comunhão (Lv 3)</div>
+                    <div><strong>🐑 Pecado:</strong> Expiação (Lv 4)</div>
+                    <div><strong>⚖️ Culpa:</strong> Restituição +20% (Lv 5)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 4: Festas (existente) -->
+        <div id="mod4" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-calendar-alt"></i> Roda do Ano Litúrgico</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
+                    <span class="btn-tab" data-fest="pascoa">🌸 Páscoa</span>
+                    <span class="btn-tab" data-fest="asmos">🍞 Pães Asmos</span>
+                    <span class="btn-tab" data-fest="primicias">🌾 Primícias</span>
+                    <span class="btn-tab" data-fest="pentecostes">🕒 Pentecostes</span>
+                    <span class="btn-tab" data-fest="trombetas">📯 Trombetas</span>
+                    <span class="btn-tab" data-fest="expiação">⚖️ Expiação</span>
+                    <span class="btn-tab" data-fest="tabernaculos">🏕️ Tabernáculos</span>
+                </div>
+                <div id="festivalDetail" style="background: #efe6db; border-radius: 1.5rem; padding: 1.5rem; margin-top: 1rem;">
+                    <p>Clique em qualquer festa para ver detalhes e cumprimento profético.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 5: Cores (existente) -->
+        <div id="mod5" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-palette"></i> Cores e Materiais</h3>
+                <div class="feature-grid">
+                    <div style="background: #FFD700; padding: 0.5rem; border-radius: 0.5rem; color: black;">Ouro — Divindade</div>
+                    <div style="background: #C0C0C0; padding: 0.5rem; border-radius: 0.5rem; color: black;">Prata — Redenção</div>
+                    <div style="background: #B87333; padding: 0.5rem; border-radius: 0.5rem; color: white;">Bronze — Juízo</div>
+                    <div style="background: #8B5A2B; padding: 0.5rem; border-radius: 0.5rem; color: white;">Acácia — Humanidade</div>
+                    <div style="background: #0000FF; padding: 0.5rem; border-radius: 0.5rem; color: white;">Azul — Origem celestial</div>
+                    <div style="background: #800080; padding: 0.5rem; border-radius: 0.5rem; color: white;">Púrpura — Realeza</div>
+                    <div style="background: #FF2400; padding: 0.5rem; border-radius: 0.5rem; color: white;">Escarlate — Sacrifício</div>
+                    <div style="background: #FAF0E6; padding: 0.5rem; border-radius: 0.5rem; color: black;">Linho — Humanidade perfeita</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 6: Urim e Tumim (existente) -->
+        <div id="mod6" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-gem"></i> Urim e Tumim (Êx 28:30)</h3>
+                <p>Pedras no peitoral do sumo sacerdote para conhecer a vontade divina. Urim = "luzes"; Tumim = "perfeições". Cristo é a revelação perfeita da vontade do Pai (Jo 14:9).</p>
+            </div>
+        </div>
+
+        <!-- Módulo 7: Sacerdócio (existente) -->
+        <div id="mod7" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-users"></i> Ordens Sacerdotais</h3>
+                <p><strong>21 ordens</strong> de sacerdotes (1Cr 24) servindo no templo. Famílias levíticas:</p>
+                <ul>
+                    <li><strong>Gersonitas:</strong> cortinas e coberturas</li>
+                    <li><strong>Coates:</strong> objetos sagrados</li>
+                    <li><strong>Meraritas:</strong> estruturas</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 8: Música (existente) -->
+        <div id="mod8" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-music"></i> Música no Santuário</h3>
+                <p><strong>4.000 músicos</strong> organizados por Davi em 24 escalas (1Cr 23:5).</p>
+                <ul>
+                    <li>🎵 Harpa — profecia, expulsava espíritos</li>
+                    <li>🥁 Címbalos — louvor exuberante</li>
+                    <li>📯 Trombetas — convocação, guerra</li>
+                    <li>🎺 Shofar — arrependimento, coroação</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 9: Números (existente) -->
+        <div id="mod9" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-hashtag"></i> Simbolismo dos Números</h3>
+                <div class="feature-grid">
+                    <div><strong>3</strong> — Divindade</div>
+                    <div><strong>4</strong> — Terra</div>
+                    <div><strong>5</strong> — Graça</div>
+                    <div><strong>7</strong> — Perfeição</div>
+                    <div><strong>10</strong> — Lei</div>
+                    <div><strong>12</strong> — Povo de Deus</div>
+                    <div><strong>24</strong> — Sacerdócio</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 10: Arqueologia (existente) -->
+        <div id="mod10" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-archway"></i> Descobertas Arqueológicas</h3>
+                <div class="archaeology-item">🗿 <strong>Göbekli Tepe</strong> (11.500 anos): Templo mais antigo do mundo, mostra que o ser humano sempre buscou a Deus.</div>
+                <div class="archaeology-item">📜 <strong>Papiro de Elephantine</strong>: Comunidade judaica no Egito com templo próprio (séc. V a.C.)</div>
+                <div class="archaeology-item">🏺 <strong>Inscrição de Tell Dan</strong>: Primeira menção da "Casa de Davi" fora da Bíblia.</div>
+            </div>
+        </div>
+
+        <!-- Módulo 11: Pioneiros (existente) -->
+        <div id="mod11" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-history"></i> Jornada dos Pioneiros</h3>
+                <div class="timeline-event">
+                    <span class="event-year">22/10/1844</span>
+                    <span>Grande Desapontamento</span>
+                </div>
+                <div class="timeline-event">
+                    <span class="event-year">23/10/1844</span>
+                    <span>Hiram Edson no celeiro: "Céu abriu-se... Cristo entrou no Santo dos Santos"</span>
+                </div>
+                <div class="timeline-event">
+                    <span class="event-year">1846</span>
+                    <span>O.R.L. Crosier publica estudo sobre purificação do santuário</span>
+                </div>
+                <div class="timeline-event">
+                    <span class="event-year">1847</span>
+                    <span>Ellen White confirma: "centro da obra de Cristo"</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 12: Novo Testamento (existente) -->
+        <div id="mod12" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-bible"></i> Santuário no Novo Testamento</h3>
+                <ul>
+                    <li><strong>Jo 1:14</strong> — "Tabernaculou entre nós" (eskénosen)</li>
+                    <li><strong>Jo 2:19-21</strong> — "Destruí este santuário" (seu corpo)</li>
+                    <li><strong>Mt 27:51</strong> — Véu rasgado: acesso direto</li>
+                    <li><strong>1Pe 2:5</strong> — "Sois santuário espiritual"</li>
+                    <li><strong>1Co 3:16</strong> — "Sois santuário de Deus"</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Módulo 13: Controvérsias (existente) -->
+        <div id="mod13" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-exclamation-triangle"></i> Controvérsias Textuais</h3>
+                <div class="controversy-box">
+                    <p><strong>Alguns textos de Ellen White foram alterados em compilações póstumas</strong> — por exemplo, "Evangelismo" (1946) modificou passagens sobre o Espírito Santo.</p>
+                    <p style="margin-top: 1rem;">✅ Abordagem honesta: apresentar o texto original quando disponível, explicar o contexto da compilação.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Módulo 14: Fundamentos Teológicos (existente) -->
+        <div id="mod14" class="module-content">
+            <div class="feature-card">
+                <h3><i class="fas fa-universe"></i> Cosmologia do Santuário: Céu e Terra</h3>
+                <div class="cosmology-section">
+                    <p>O tabernáculo era visto como um <strong>microcosmo</strong> do universo:</p>
+                    <ul>
+                        <li>🌟 <strong>Santo dos Santos</strong> — céu dos céus</li>
+                        <li>✨ <strong>Lugar Santo</strong> — céu visível (sol, lua, estrelas)</li>
+                        <li>🌍 <strong>Pátio</strong> — terra</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== MÓDULO 15: DETALHES ARQUITETÔNICOS E ORGANIZACIONAIS (NOVO) ===== -->
+        <div id="mod15" class="module-content">
+            <!-- 1. Números 40 e 50 -->
+            <div class="feature-card">
+                <h3><i class="fas fa-sort-numeric-up-alt"></i> 1. O Significado dos Números 40 e 50</h3>
+                <div class="feature-grid">
+                    <div><strong>40</strong> — Provação, preparo, julgamento<br>
+                    <small>40 anos no deserto, 40 dias de Moisés no monte, 40 dias de Jesus no deserto</small></div>
+                    <div><strong>50</strong> — Pentecostes, libertação, jubileu<br>
+                    <small>50º dia (Pentecostes), Ano do Jubileu (Lv 25), 50 côvados de largura do pátio</small></div>
+                </div>
+                <p style="margin-top: 0.8rem;">O pátio tinha 100 x 50 côvados — a largura de 50 aponta para o Pentecostes (graça) e o comprimento de 100 para a plenitude da lei (10²).</p>
+            </div>
+
+            <!-- 2. Utensílios Menores -->
+            <div class="feature-card">
+                <h3><i class="fas fa-tools"></i> 2. Os Utensílios Menores do Santuário</h3>
+                <table class="comparison-table">
+                    <tr><th>Utensílio</th><th>Local</th><th>Significado</th></tr>
+                    <tr><td><strong>Pás, bacias, garfos</strong> (Êx 27:3)</td><td>Altar</td><td>Remoção das cinzas — Cristo remove nossos pecados</td></tr>
+                    <tr><td><strong>Espátulas, bacias</strong> (Nm 4:14)</td><td>Altar</td><td>Serviço diário — ministração contínua</td></tr>
+                    <tr><td><strong>Tenazes e apagadores</strong> (Êx 25:38)</td><td>Candelabro</td><td>Cuidado com a luz — Deus preserva nossa chama</td></tr>
+                    <tr><td><strong>Galhetas e incensários</strong> (Nm 4:9)</td><td>Altar de incenso</td><td>Orações específicas — intercessão detalhada</td></tr>
+                </table>
+                <p style="margin-top: 0.8rem;"><i class="fas fa-quote-right"></i> EGW: "Cada detalhe do serviço do santuário era importante aos olhos de Deus."</p>
+            </div>
+
+            <!-- 3. Os Metais: Ouro, Prata, Bronze, Ferro -->
+            <div class="feature-card">
+                <h3><i class="fas fa-coins"></i> 3. O Significado dos Metais</h3>
+                <div class="feature-grid">
+                    <div style="background: #FFD700; padding: 0.5rem; border-radius: 0.5rem; color: black;"><strong>Ouro</strong> — Divindade, realeza, pureza<br>Lugar Santo e Santíssimo</div>
+                    <div style="background: #C0C0C0; padding: 0.5rem; border-radius: 0.5rem; color: black;"><strong>Prata</strong> — Redenção, resgate<br>Bases das tábuas (Êx 38:27)</div>
+                    <div style="background: #B87333; padding: 0.5rem; border-radius: 0.5rem; color: white;"><strong>Bronze</strong> — Juízo, resistência<br>Altar do holocausto, pia</div>
+                    <div style="background: #434343; padding: 0.5rem; border-radius: 0.5rem; color: white;"><strong>Ferro</strong> — Servidão, dureza<br>Ausente no santuário (apenas no mundo)</div>
+                </div>
+                <p style="margin-top: 0.8rem;">A prata como base das tábuas: cada crente redimido sustenta a estrutura da igreja. A ausência de ferro mostra que no santuário não há lugar para opressão.</p>
+            </div>
+
+            <!-- 4. As Quatro Coberturas do Tabernáculo -->
+            <div class="feature-card">
+                <h3><i class="fas fa-layer-group"></i> 4. As Quatro Coberturas (Êxodo 26)</h3>
+                <div class="cover-layer">
+                    <div class="cover-item">
+                        <div class="cover-color" style="background: #FFD700;"></div>
+                        <div><strong>1ª (interior):</strong> Linho fino torcido — branco, azul, púrpura, carmesim. A beleza de Cristo vista de dentro.</div>
+                    </div>
+                    <div class="cover-item">
+                        <div class="cover-color" style="background: #2C2C2C;"></div>
+                        <div><strong>2ª:</strong> Pêlo de cabra — preto. Cristo como "servo" (sem formosura).</div>
+                    </div>
+                    <div class="cover-item">
+                        <div class="cover-color" style="background: #8B0000;"></div>
+                        <div><strong>3ª:</strong> Peles de carneiro tingidas — vermelho. Consagração, sangue.</div>
+                    </div>
+                    <div class="cover-item">
+                        <div class="cover-color" style="background: #8B7355;"></div>
+                        <div><strong>4ª (exterior):</strong> Peles de texugo — cinza/marrom. Aparência simples aos olhos humanos.</div>
+                    </div>
+                </div>
+                <p style="margin-top: 0.8rem;">Isaías 53:2 — "Não tinha beleza nem formosura". A cobertura externa era simples, mas por dentro era glorioso. Assim é Cristo e a igreja.</p>
+            </div>
+
+            <!-- 5. As Colunas e Suas Bases -->
+            <div class="feature-card">
+                <h3><i class="fas fa-columns"></i> 5. As Colunas e Suas Bases</h3>
+                <table class="comparison-table">
+                    <tr><th>Local</th><th>Material da Coluna</th><th>Material da Base</th><th>Significado</th></tr>
+                    <tr><td>Entrada do pátio</td><td>Bronze</td><td>Bronze</td><td>Juízo sobre a entrada</td></tr>
+                    <tr><td>Entrada do Lugar Santo</td><td>Madeira dourada</td><td>Bronze</td><td>Líderes (humanidade+divindade) sobre base de juízo</td></tr>
+                    <tr><td>Véu do Santíssimo</td><td>Madeira dourada</td><td>Prata</td><td>Líderes sobre base de redenção</td></tr>
+                </table>
+                <p style="margin-top: 0.8rem;">Progressão: do juízo (bronze) para a redenção (prata) — o caminho do pecador até a presença de Deus.</p>
+            </div>
+
+            <!-- 6. O Acampamento das Tribos -->
+            <div class="feature-card">
+                <h3><i class="fas fa-campground"></i> 6. O Acampamento das Tribos (Números 2)</h3>
+                <div class="camp-grid">
+                    <div></div>
+                    <div class="camp-north">NORTE<br>Dã · Aser · Naftali</div>
+                    <div></div>
+                    
+                    <div class="camp-west">OESTE<br>Efraim · Manassés · Benjamim</div>
+                    <div class="camp-center">SANTUÁRIO</div>
+                    <div class="camp-east">LESTE (entrada)<br>Judá · Issacar · Zebulom</div>
+                    
+                    <div></div>
+                    <div class="camp-south">SUL<br>Rúben · Simeão · Gade</div>
+                    <div></div>
+                </div>
+                <p style="margin-top: 1rem;"><strong>Significado profético:</strong></p>
+                <ul>
+                    <li><strong>Judá</strong> (leão) à entrada — Cristo é a porta</li>
+                    <li><strong>Rúben</strong> ao sul — "eis um filho" (humanidade)</li>
+                    <li><strong>Efraim</strong> ao oeste — "frutífero" (igreja)</li>
+                    <li><strong>Dã</strong> ao norte — "julgar" (juízo final)</li>
+                </ul>
+                <p style="margin-top: 0.8rem;"><i class="fas fa-quote-right"></i> EGW: "O acampamento de Israel era um quadro em miniatura do plano de Deus para Seu povo."</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript interativo (ORIGINAL + NOVO) -->
+    <footer>
+        <p class="footnote"><i class="fas fa-star-of-david"></i> “Pela fé Ele o abandonou, não temendo a ira do rei; porque ficou firme, como vendo o invisível.” (Hb 11:27) · Tudo aponta para o Cordeiro</p>
+        <p style="margin-top: 1.5rem;">Conteúdo baseado nas Escrituras e nos escritos de Ellen G. White — Estudo do Santuário (perspectiva adventista).</p>
+    </footer>
+</div>
+
+<script>
+    (function() {
+        // ===== CÓDIGO ORIGINAL (PRESERVADO) =====
+        const tabButtons = document.querySelectorAll('#tabGroup .btn-tab');
+        const terrestrialDiv = document.getElementById('dynamicTerrestrial');
+
+        const contentMap = {
+            patio: `
+                <h3>🏛 Pátio (Êxodo 27:9-19)</h3>
+                <p><strong>Altar de holocausto (cobre) e pia de bronze.</strong> Simbolizava a entrega do pecador e a purificação inicial. EGW: “O penitente dirigia-se ao altar, punha a mão sobre a vítima, confessava os pecados, transferindo-os assim para a oferta.” (<em>O Grande Conflito</em>, 417)</p>
+                <ul>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> <strong>Justificação pela fé</strong> — o cordeiro aponta para Jesus (Jo 1:29).</li>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> A pia: lavagem da contaminação diária, símbolo da Palavra.</li>
+                </ul>
+            `,
+            lugarSanto: `
+                <h3>🕯 Lugar Santo (Êxodo 26:35)</h3>
+                <p><strong>Mesa dos pães, candelabro de ouro, altar de incenso.</strong> Diário ministério sacerdotal. EGW: “O sacerdote entrava diariamente no Lugar Santo ... representando a contínua mediação de Cristo.” (<em>Patriarcas e Profetas</em>, 353).</p>
+                <ul>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> Pães: Cristo, o sustento espiritual.</li>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> Candelabro: Igreja iluminada pelo Espírito.</li>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> Incenso: orações subindo a Deus (Ap 5:8).</li>
+                </ul>
+            `,
+            sanctum: `
+                <h3>👑 Santo dos Santos (Êxodo 26:33-34)</h3>
+                <p><strong>Arca da Aliança, propiciatório, querubins.</strong> Somente no Dia da Expiação o sumo sacerdote entrava. EGW: “Ali a presença divina se manifestava entre os querubins. Era o trono de Deus no meio do Seu povo.” (<em>PP</em>, 349).</p>
+                <ul>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> A Lei dentro da arca: justiça e juízo.</li>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> Propiciatório: sangue aspergido — misericórdia.</li>
+                    <li><i class="fas fa-check" style="color:#a57c55;"></i> Aponta para o juízo investigativo (Dn 7:9-10).</li>
+                </ul>
+            `
+        };
+
+        function setActiveTab(buttons, activeId) {
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.part === activeId || btn.dataset.heaven === activeId) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const part = this.dataset.part;
+                if (part && contentMap[part]) {
+                    terrestrialDiv.innerHTML = contentMap[part];
+                    setActiveTab(tabButtons, part);
+                }
+            });
+        });
+
+        const heavenButtons = document.querySelectorAll('#tabGroup2 .btn-tab');
+        const celestialDiv = document.getElementById('dynamicCelestial');
+
+        const heavenContent = {
+            daily: `
+                <h3>📖 Ministério diário (desde a ascensão)</h3>
+                <p>Cristo, nosso Sumo Sacerdote, ministra Seu sangue em favor do pecador arrependido (Hebreus 7:25). EGW: “A intercessão de Cristo no santuário celestial é essencial para o plano da redenção.” (<em>Primeiros Escritos</em>, 260).</p>
+                <ul>
+                    <li><i class="fas fa-star-of-life" style="color:#9f7e5c;"></i> Perdão, poder e representação contínua.</li>
+                    <li><i class="fas fa-star-of-life" style="color:#9f7e5c;"></i> As sete lâmpadas (Ap 4:5) simbolizam o ministério perene.</li>
+                </ul>
+            `,
+            yearly: `
+                <h3>⚖ Dia da Expiação / Juízo (Lv 16)</h3>
+                <p><strong>Purificação do santuário e eliminação do pecado.</strong> A partir de 1844, Cristo entrou no Santo dos Santos celestial para o juízo investigativo (Dn 7:10). EGW: “A obra de juízo é a purificação do santuário celestial das marcas do pecado.” (<em>O Grande Conflito</em>, 421).</p>
+                <ul>
+                    <li><i class="fas fa-star-of-life" style="color:#9f7e5c;"></i> Bode emissário (Azazel) simboliza Satanás, finalmente responsabilizado.</li>
+                    <li><i class="fas fa-star-of-life" style="color:#9f7e5c;"></i> O povo afligia a alma — chamado ao autoexame.</li>
+                </ul>
+            `
+        };
+
+        function setActiveHeavenTab(activeId) {
+            heavenButtons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.heaven === activeId) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        heavenButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const phase = this.dataset.heaven;
+                if (phase && heavenContent[phase]) {
+                    celestialDiv.innerHTML = heavenContent[phase];
+                    setActiveHeavenTab(phase);
+                }
+            });
+        });
+
+        // ===== CÓDIGO NOVO PARA OS MÓDULOS =====
+        const moduleBtns = document.querySelectorAll('.module-btn');
+        const modules = document.querySelectorAll('.module-content');
+
+        moduleBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                moduleBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                modules.forEach(m => m.classList.remove('active'));
+                const targetId = this.dataset.module;
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+
+        // Roda de festas interativa
+        const festivalData = {
+            pascoa: "🌸 PÁSCOA (Nisã 14): Cordeiro sacrificado. Cumprimento: crucificação de Cristo (1Co 5:7).",
+            asmos: "🍞 PÃES ASMOS (Nisã 15-21): Eliminação do fermento (pecado). Cumprimento: vida sem pecado de Cristo.",
+            primicias: "🌾 PRIMÍCIAS (Nisã 16): Primeiras espigas. Cumprimento: ressurreição de Cristo (1Co 15:20).",
+            pentecostes: "🕒 PENTECOSTES (Sivã 6): Dois pães fermentados. Cumprimento: Espírito Santo (At 2).",
+            trombetas: "📯 TROMBETAS (Tishri 1): Chamado ao arrependimento. Cumprimento: juízo (Ap 14).",
+            expiação: "⚖️ EXPIAÇÃO (Tishri 10): Purificação do santuário. Cumprimento: juízo investigativo (1844).",
+            tabernaculos: "🏕️ TABERNÁCULOS (Tishri 15-21): Presença de Deus. Cumprimento: restauração final (Ap 21)."
+        };
+
+        document.querySelectorAll('[data-fest]').forEach(el => {
+            el.addEventListener('click', function() {
+                const fest = this.dataset.fest;
+                document.getElementById('festivalDetail').innerHTML = `<p>${festivalData[fest]}</p>`;
+            });
+        });
+    })();
+</script>
+</body>
+</html>
