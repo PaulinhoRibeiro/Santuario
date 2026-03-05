@@ -479,6 +479,55 @@
             border-radius: 50%;
         }
 
+        /* Estilos para a seção 3D */
+        .model3d-section {
+            background: #fffcf7;
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 2rem 0;
+            border: 2px solid #b48647;
+            box-shadow: 0 15px 30px -12px #8b6f53;
+        }
+
+        .model3d-section h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2rem;
+            color: #3e2f23;
+            border-left: 6px solid #b48647;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .model-container {
+            width: 100%;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 25px -10px #2e2a28;
+            aspect-ratio: 16/9;
+            background: #2b1f15; /* fundo escuro para destacar o modelo */
+        }
+
+        .model-container iframe {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border: none;
+        }
+
+        .model-caption {
+            text-align: center;
+            margin-top: 1rem;
+            color: #6b4f3a;
+            font-style: italic;
+            background: #efe6db;
+            padding: 0.5rem 1.5rem;
+            border-radius: 40px;
+            display: inline-block;
+        }
+
         footer {
             margin-top: 3rem;
             text-align: center;
@@ -598,6 +647,26 @@
             <h3 style="color: #6e4f37; font-size: 1.7rem; font-weight: 400; display: flex; gap: 0.5rem;"><i class="fas fa-dove"></i> Expiação final</h3>
             <p>No dia da expiação (Levítico 16) o sumo sacerdote purificava o santuário. Cristo, como nosso Sumo Sacerdote, iniciou em 1844 a purificação do celestial — juízo pré-advento. Isso define a mensagem do primeiro anjo (Ap 14:6,7).</p>
             <p><i class="fas fa-check-circle" style="color:#8f6d4b;"></i> “O santuário em que Jesus ministra por nós é o grande original, do qual o construído por Moisés era uma cópia.” — <strong>GC 415</strong></p>
+        </div>
+    </div>
+
+    <!-- ===== NOVA SEÇÃO: TABERNÁCULO EM 3D (SKETCHFAB) ===== -->
+    <div class="model3d-section">
+        <h2><i class="fas fa-cube"></i> Tabernáculo em 3D <i class="fas fa-cube"></i></h2>
+        <p style="margin-bottom: 1.5rem; color: #5d4635;">Explore cada detalhe da estrutura do Tabernáculo com este modelo interativo. Use o mouse ou touch para girar, aproximar e examinar.</p>
+        <div class="model-container">
+            <iframe title="Tabernacle 3D Model" 
+                src="https://sketchfab.com/models/57e4cd4ad59a45c78c8e1b81c7c23d9b/embed" 
+                allow="autoplay; fullscreen; vr; xr-spatial-tracking" 
+                style="width:100%; height:100%; border:none;">
+            </iframe>
+        </div>
+        <div class="model-caption">
+            <i class="fas fa-expand-alt"></i> Use os controles para navegar · Modelo por Sketchfab
+        </div>
+        <!-- Breve reflexão EGW sobre a importância do visual -->
+        <div class="egw-highlight" style="margin-top: 1.5rem;">
+            <i class="fas fa-feather-alt"></i> “Dever-se-ia manter perante o povo o significado do santuário e de seu serviço, pois ali são revelados grandes e solenes mistérios.” — <strong>Testemunhos para a Igreja, vol. 5, p. 402</strong>
         </div>
     </div>
 
